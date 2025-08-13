@@ -1,0 +1,30 @@
+/* Container styling */
+.container {
+  text-align: center;
+  margin-top: 50px;
+}
+
+/* The color box */
+#color-box {
+  width: 200px;
+  height: 200px;
+  background-color: lightblue;
+  margin: 20px auto;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Button styling */
+#change-color-btn {
+  padding: 10px 20px;
+  background-color: #007bff;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#change-color-btn:hover {
+  background-color: #0056b3;
+}
